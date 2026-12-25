@@ -97,6 +97,14 @@ By contrast, tighter external caps apply to **Fireflies.ai** (`1.5–2.0 GB` pai
 
 ---
 
+## Related References & Companion Documentation
+
+- **2026 Side-by-Side Comparison Matrix**: https://purekittools.com/compare — interactive pricing, upload limit, and privacy reference table aligned with the December 2026 baseline.
+- **2026 Transcription Pricing Reality Check**: https://purekittools.com/guides/transcription-pricing-reality-check-2026 — written break-even walkthrough covering occasional, bi-weekly, and high-volume transcription workloads.
+- **Companion Verification Repository**: https://github.com/purekit-studio/purekit-benchmarks-and-privacy — reproducible browser DevTools 0-byte raw video upload audit guide and data lifecycle specification.
+
+---
+
 ## Maintainer Disclosure, Corrections & Trademarks
 
 - **Neutrality & Conflict-of-Interest Disclosure**: This open benchmark repository is maintained by **PureKit Studio** under the MIT License. PureKit (`purekittools.com`) appears strictly as one neutral row using the same schema and entry-tier cost rules as the other 10 products, and the calculator explicitly highlights workloads where local Whisper, TurboScribe Unlimited, Sonix, or Rev are cheaper or better suited.
