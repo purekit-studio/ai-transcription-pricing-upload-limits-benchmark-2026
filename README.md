@@ -28,6 +28,8 @@ python3 scripts/break_even_calc.py --hours 18 --billing-cycle monthly --format j
 python3 -m unittest discover -s tests -v
 ```
 
+> **Prefer a browser UI?** An interactive, zero-login web calculator powered by this same December 2026 benchmark dataset is available at [purekittools.com/tools/transcription-cost-calculator](https://purekittools.com/tools/transcription-cost-calculator).
+
 ---
 
 ## Repository Structure
@@ -99,6 +101,8 @@ By contrast, tighter external caps apply to **Fireflies.ai** (`1.5–2.0 GB` pai
 
 ## Related References & Companion Documentation
 
+- **Interactive Web Cost Calculator**: https://purekittools.com/tools/transcription-cost-calculator — browser-based 1-year and 3-year break-even calculator built on this same December 2026 pricing dataset.
+- **2026 Upload Size & Duration Limits Compared**: https://purekittools.com/use-cases/transcription-upload-limits-compared — cross-vendor breakdown of single-file GB limits, duration caps, and browser-local extraction boundaries.
 - **2026 Side-by-Side Comparison Matrix**: https://purekittools.com/compare — interactive pricing, upload limit, and privacy reference table aligned with the December 2026 baseline.
 - **2026 Transcription Pricing Reality Check**: https://purekittools.com/guides/transcription-pricing-reality-check-2026 — written break-even walkthrough covering occasional, bi-weekly, and high-volume transcription workloads.
 - **Companion Verification Repository**: https://github.com/purekit-studio/purekit-benchmarks-and-privacy — reproducible browser DevTools 0-byte raw video upload audit guide and data lifecycle specification.
