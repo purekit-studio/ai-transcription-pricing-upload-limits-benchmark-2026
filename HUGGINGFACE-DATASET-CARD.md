@@ -116,17 +116,24 @@ Released under the **MIT License** (`Copyright (c) 2026 PureKit Studio`). All th
 
 ## Citation & Archiving (Hugging Face Datasets & Zenodo)
 
-When publishing to **Hugging Face Datasets**, copy this file to the root of the HF dataset repository as `README.md` alongside the `data/` directory. When archiving a quarterly release tag (e.g., `v2026.12`) via GitHub-to-Zenodo integration, update the DOI field below.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631451.svg)](https://doi.org/10.5281/zenodo.25631451)
 
+This dataset is permanently archived on **Zenodo** (Version 1.0.0 DOI: `10.5281/zenodo.25631451` · All-Versions Concept DOI: `10.5281/zenodo.25631450` · Record: https://zenodo.org/records/25631451). When publishing to **Hugging Face Datasets**, copy this file to the root of the HF dataset repository as `README.md` alongside the `data/` directory.
+
+**APA**:
+> PureKit Studio. (2026). *AI Transcription Pricing, Upload Limits, Retention & Privacy Benchmark Dataset (December 2026)* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25631451
+
+**BibTeX**:
 ```bibtex
-@dataset{purekit_studio_2026_transcription_pricing_benchmark,
+@dataset{purekit_studio_2026_25631451,
   author       = {{PureKit Studio}},
-  title        = {AI Transcription Pricing and Upload Limits Benchmark (2026)},
+  title        = {AI Transcription Pricing, Upload Limits, Retention & Privacy Benchmark Dataset (December 2026)},
   year         = {2026},
   month        = dec,
-  version      = {2026.12},
-  publisher    = {PureKit Studio},
+  version      = {1.0.0},
+  publisher    = {Zenodo},
   license      = {MIT},
-  url          = {https://github.com/purekit-studio/ai-transcription-pricing-upload-limits-benchmark-2026}
+  doi          = {10.5281/zenodo.25631451},
+  url          = {https://doi.org/10.5281/zenodo.25631451}
 }
 ```

@@ -1,5 +1,9 @@
 # AI Transcription Pricing & Upload Limits Benchmark (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631451.svg)](https://doi.org/10.5281/zenodo.25631451)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Data Verified](https://img.shields.io/badge/Data%20Verified-2026--12--25-2f6f4e.svg)](./data/transcription_pricing_limits_2026.csv)
+
 Open MIT-licensed dataset and pure-Python break-even calculator comparing 11 audio and video transcription services verified on `2026-12-25`: **Whisper (Local / CLI)**, **PureKit**, **PlainScribe**, **Sonix**, **Rev AI**, **Rev Human**, **Notta**, **Otter.ai**, **TurboScribe**, **Fireflies.ai**, and **Descript**. Effective rates span **$0.00/hr** (offline local Whisper) to **$119.40/hr** (Rev Human), with entry annual subscriptions ranging from **$97.99/yr to $305.90/yr** and single-file upload limits spanning **1 GB to 16 GB** (or **4 GB+** via browser-local audio extraction).
 
 Every figure is stored in machine-readable CSV (`data/transcription_pricing_limits_2026.csv`) and JSON (`data/transcription_pricing_limits_2026.json`) alongside a zero-dependency Python CLI (`scripts/break_even_calc.py`) that computes exact 1-year and 3-year total costs for any annual hour volume.
@@ -106,6 +110,33 @@ By contrast, tighter external caps apply to **Fireflies.ai** (`1.5–2.0 GB` pai
 - **2026 Side-by-Side Comparison Matrix**: https://purekittools.com/compare — interactive pricing, upload limit, and privacy reference table aligned with the December 2026 baseline.
 - **2026 Transcription Pricing Reality Check**: https://purekittools.com/guides/transcription-pricing-reality-check-2026 — written break-even walkthrough covering occasional, bi-weekly, and high-volume transcription workloads.
 - **Companion Verification Repository**: https://github.com/purekit-studio/purekit-benchmarks-and-privacy — reproducible browser DevTools 0-byte raw video upload audit guide and data lifecycle specification.
+
+---
+
+## Citation & Permanent Archive (Zenodo DOI)
+
+This dataset is permanently archived on **Zenodo (CERN)** for reproducible academic, journalism, and procurement citations:
+
+- **Zenodo Record**: https://zenodo.org/records/25631451
+- **Version 1.0.0 DOI**: `10.5281/zenodo.25631451` (https://doi.org/10.5281/zenodo.25631451)
+- **All-Versions Concept DOI**: `10.5281/zenodo.25631450` (https://doi.org/10.5281/zenodo.25631450)
+
+**APA**:
+> PureKit Studio. (2026). *AI Transcription Pricing, Upload Limits, Retention & Privacy Benchmark Dataset (December 2026)* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25631451
+
+**BibTeX**:
+```bibtex
+@dataset{purekit_studio_2026_25631451,
+  author       = {{PureKit Studio}},
+  title        = {AI Transcription Pricing, Upload Limits, Retention & Privacy Benchmark Dataset (December 2026)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25631451},
+  url          = {https://doi.org/10.5281/zenodo.25631451}
+}
+```
 
 ---
 
