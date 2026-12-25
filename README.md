@@ -1,6 +1,7 @@
 # AI Transcription Pricing & Upload Limits Benchmark (2026)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631451.svg)](https://doi.org/10.5281/zenodo.25631451)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/purekit-studio/ai-transcription-pricing-upload-limits-benchmark-2026)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Data Verified](https://img.shields.io/badge/Data%20Verified-2026--12--25-2f6f4e.svg)](./data/transcription_pricing_limits_2026.csv)
 
@@ -109,6 +110,7 @@ By contrast, tighter external caps apply to **Fireflies.ai** (`1.5–2.0 GB` pai
 - **2026 Upload Size & Duration Limits Compared**: https://purekittools.com/use-cases/transcription-upload-limits-compared — cross-vendor breakdown of single-file GB limits, duration caps, and browser-local extraction boundaries.
 - **2026 Side-by-Side Comparison Matrix**: https://purekittools.com/compare — interactive pricing, upload limit, and privacy reference table aligned with the December 2026 baseline.
 - **2026 Transcription Pricing Reality Check**: https://purekittools.com/guides/transcription-pricing-reality-check-2026 — written break-even walkthrough covering occasional, bi-weekly, and high-volume transcription workloads.
+- **Hugging Face Datasets Mirror (Interactive Parquet Viewer)**: https://huggingface.co/datasets/purekit-studio/ai-transcription-pricing-upload-limits-benchmark-2026 — live browsable MIT dataset card and Parquet table mirror.
 - **Companion Verification Repository**: https://github.com/purekit-studio/purekit-benchmarks-and-privacy — reproducible browser DevTools 0-byte raw video upload audit guide and data lifecycle specification.
 
 ---
